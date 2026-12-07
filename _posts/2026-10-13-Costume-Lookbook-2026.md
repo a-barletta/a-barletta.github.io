@@ -38,7 +38,7 @@ Rory wears a choker-type necklace with this outfit, but I could not find my chok
 <p align="left">I think this outfit is one of Rory’s more memorable ones because it appears in the first episode of the entire series.</p>
 </p>
 <br/>
-The next couple of outfits are from another favorite show of mine, _That 70s Show_. First I did a Jackie-type look because I have this really scratchy vintage seater that probably belonged to my mother, but it’s perfect for Jackie! It’s a white turtleneck with blue and purple flowers embroidered (I think) on with a semi-chunky yarn.
+The next couple of outfits are from another favorite show of mine, _That 70s Show_. First I did a Jackie-type look because I have this really scratchy vintage sweater that probably belonged to my mother, but it’s perfect for Jackie! It’s a white turtleneck with blue and purple flowers embroidered (I think) on with a semi-chunky yarn.
 <br/>
 <br/>
 I paired the sweater with a pair of jeans that fan out at the bottom and the same brown heeled clogs I used to create Lindsay from _Total Drama Island_. This is not the last appearance from the brown heeled clogs.
@@ -70,7 +70,8 @@ I decided to recreate Lindsay’s look from the episode “Kim Kelly is my frien
 <br/>
 Now that I have created looks from five of the best TV shows that exist in our world, I want to move on to characters from the best movies. The first look I want to share with you is Nicki Freeman from the hit movie _Obsession._ I have a bunch of pieces that worked really well for her first look in the movie.
 <br/>
-I wore a green long-sleeve top even though hers in the movie is gray because I felt my green shirt matched the style the best. Then I put on black shorts, a denim jacket, leg warmers because I don’t have socks that go that high, and brown heeled boots.
+<br/>
+I wore a green long-sleeve top, even though hers in the movie is gray, because I felt my green shirt matched the style the best. Then I put on black shorts, a denim jacket, leg warmers because I don’t have socks that go that high, and brown heeled boots.
 <br/>
 <p align="center">
       <img src="https://github.com/a-barletta/a-barletta.github.io/blob/main/images/Nicki.JPG?raw=true"
@@ -115,7 +116,7 @@ It’s so simple, yet so pretty and fun to wear–black skirt, white tank top, p
 Now, I couldn’t do a Halloween lookbook without re-creating one of Cher Horowitz’s outfits from _Clueless._ I am very sad to report that I do not own a plaid yellow skirt, but the outfit that I was able to make from the clothes in my closet turned out really well.
 <br/>
 <br/>
-This outfit is from the scene in the movie where Cher is sitting uncomfortably next to Josh on the couch. She wears a white t-shirt with a pink camisole overtop and jeans. That may be a fashion sin to some, but I actually want to wear this out now. Nobody can stop me.
+This outfit is from the scene in the movie where Cher is sitting uncomfortably next to Josh on the couch. She wears a white t-shirt with a pink camisole over top, and jeans. That may be a fashion sin to some, but I actually want to wear this out now. Nobody can stop me.
 <br/>
 <br/>
 I decided on white tennis shoes to go with this outfit since Cher wears tennis shoes with her more casual outfits in the movie.
