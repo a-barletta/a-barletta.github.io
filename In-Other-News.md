@@ -43,3 +43,5 @@ Just a fun little project I started. Any similarities to actual people/places ar
 [19th Edition 9 November 2026](https://canva.link/7fx1o2fgpdph61g)
 <br/>
 [20th Edition 23 November 2026](https://canva.link/utqp72i15gxxmga)
+<br/>
+[21st Edition 7 December 2026](https://canva.link/yzba98jm3dhe1q6)
